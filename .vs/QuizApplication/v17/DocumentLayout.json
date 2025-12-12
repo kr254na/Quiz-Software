@@ -1,0 +1,247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C#\\QuizApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|e:\\c#\\quizapplication\\quizapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|solutionrelative:quizapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|E:\\C#\\QuizApplication\\quizapplication\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|solutionrelative:quizapplication\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|e:\\c#\\quizapplication\\quizapplication\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|solutionrelative:quizapplication\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|e:\\c#\\quizapplication\\quizapplication\\class4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|solutionrelative:quizapplication\\class4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|E:\\C#\\QuizApplication\\quizapplication\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|solutionrelative:quizapplication\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|E:\\C#\\QuizApplication\\quizapplication\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|solutionrelative:quizapplication\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|e:\\c#\\quizapplication\\quizapplication\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|solutionrelative:quizapplication\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|e:\\c#\\quizapplication\\quizapplication\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|solutionrelative:quizapplication\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|e:\\c#\\quizapplication\\quizapplication\\class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|solutionrelative:quizapplication\\class3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|e:\\c#\\quizapplication\\quizapplication\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|solutionrelative:quizapplication\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|E:\\C#\\QuizApplication\\quizapplication\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|solutionrelative:quizapplication\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|e:\\c#\\quizapplication\\quizapplication\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|solutionrelative:quizapplication\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|e:\\c#\\quizapplication\\quizapplication\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{589B3CA9-1EFE-4D94-92F2-CFBB52B1A217}|QuizApplication\\QuizApplication.csproj|solutionrelative:quizapplication\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "E:\\C#\\QuizApplication\\QuizApplication\\Form2.cs",
+              "RelativeDocumentMoniker": "QuizApplication\\Form2.cs",
+              "ToolTip": "E:\\C#\\QuizApplication\\QuizApplication\\Form2.cs",
+              "RelativeToolTip": "QuizApplication\\Form2.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAIwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T04:26:22.153Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class3.cs",
+              "DocumentMoniker": "E:\\C#\\QuizApplication\\QuizApplication\\Class3.cs",
+              "RelativeDocumentMoniker": "QuizApplication\\Class3.cs",
+              "ToolTip": "E:\\C#\\QuizApplication\\QuizApplication\\Class3.cs",
+              "RelativeToolTip": "QuizApplication\\Class3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T20:06:07.868Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\C#\\QuizApplication\\QuizApplication\\Class1.cs",
+              "RelativeDocumentMoniker": "QuizApplication\\Class1.cs",
+              "ToolTip": "E:\\C#\\QuizApplication\\QuizApplication\\Class1.cs",
+              "RelativeToolTip": "QuizApplication\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T20:07:49.253Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class4.cs",
+              "DocumentMoniker": "E:\\C#\\QuizApplication\\QuizApplication\\Class4.cs",
+              "RelativeDocumentMoniker": "QuizApplication\\Class4.cs",
+              "ToolTip": "E:\\C#\\QuizApplication\\QuizApplication\\Class4.cs",
+              "RelativeToolTip": "QuizApplication\\Class4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T20:13:01.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Class2.cs",
+              "DocumentMoniker": "E:\\C#\\QuizApplication\\QuizApplication\\Class2.cs",
+              "RelativeDocumentMoniker": "QuizApplication\\Class2.cs",
+              "ToolTip": "E:\\C#\\QuizApplication\\QuizApplication\\Class2.cs",
+              "RelativeToolTip": "QuizApplication\\Class2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T18:38:59.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C#\\QuizApplication\\QuizApplication\\Program.cs",
+              "RelativeDocumentMoniker": "QuizApplication\\Program.cs",
+              "ToolTip": "E:\\C#\\QuizApplication\\QuizApplication\\Program.cs",
+              "RelativeToolTip": "QuizApplication\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T18:49:38.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "E:\\C#\\QuizApplication\\QuizApplication\\Form4.cs",
+              "RelativeDocumentMoniker": "QuizApplication\\Form4.cs",
+              "ToolTip": "E:\\C#\\QuizApplication\\QuizApplication\\Form4.cs",
+              "RelativeToolTip": "QuizApplication\\Form4.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAUwCUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T18:30:14.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "E:\\C#\\QuizApplication\\QuizApplication\\Form3.cs",
+              "RelativeDocumentMoniker": "QuizApplication\\Form3.cs",
+              "ToolTip": "E:\\C#\\QuizApplication\\QuizApplication\\Form3.cs",
+              "RelativeToolTip": "QuizApplication\\Form3.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAIwIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T18:07:28.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form4.cs [Design]",
+              "DocumentMoniker": "E:\\C#\\QuizApplication\\QuizApplication\\Form4.cs",
+              "RelativeDocumentMoniker": "QuizApplication\\Form4.cs",
+              "ToolTip": "E:\\C#\\QuizApplication\\QuizApplication\\Form4.cs [Design]",
+              "RelativeToolTip": "QuizApplication\\Form4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T18:22:14.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "E:\\C#\\QuizApplication\\QuizApplication\\Form3.cs",
+              "RelativeDocumentMoniker": "QuizApplication\\Form3.cs",
+              "ToolTip": "E:\\C#\\QuizApplication\\QuizApplication\\Form3.cs [Design]",
+              "RelativeToolTip": "QuizApplication\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T18:00:46.755Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "E:\\C#\\QuizApplication\\QuizApplication\\Form2.cs",
+              "RelativeDocumentMoniker": "QuizApplication\\Form2.cs",
+              "ToolTip": "E:\\C#\\QuizApplication\\QuizApplication\\Form2.cs [Design]",
+              "RelativeToolTip": "QuizApplication\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T04:25:30.076Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\C#\\QuizApplication\\QuizApplication\\Form1.cs",
+              "RelativeDocumentMoniker": "QuizApplication\\Form1.cs",
+              "ToolTip": "E:\\C#\\QuizApplication\\QuizApplication\\Form1.cs",
+              "RelativeToolTip": "QuizApplication\\Form1.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAUwGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T04:13:52.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\C#\\QuizApplication\\QuizApplication\\Form1.cs",
+              "RelativeDocumentMoniker": "QuizApplication\\Form1.cs",
+              "ToolTip": "E:\\C#\\QuizApplication\\QuizApplication\\Form1.cs [Design]",
+              "RelativeToolTip": "QuizApplication\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T03:53:46.012Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
